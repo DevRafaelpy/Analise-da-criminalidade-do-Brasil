@@ -1,0 +1,26 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Arquivos de dados brutos e pesados (CSV)
+data/*.csv
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Configurações locais do PyCharm / JetBrains
+.idea/
+
+# Arquivos de sistema operacional (Windows e OneDrive)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
